@@ -313,12 +313,6 @@
   },
   {
     "type": "mutation",
-    "id": "DISRESISTANT",
-    "copy-from": "DISRESISTANT",
-    "extend": { "category": [ "DISRESISTANT" ] }
-  },
-  {
-    "type": "mutation",
     "id": "ADRENALINE",
     "copy-from": "ADRENALINE",
     "extend": { "category": [ "ADRENALINE" ] }
@@ -405,7 +399,7 @@
     "type": "mutation",
     "id": "SKIN_ROUGH",
     "copy-from": "SKIN_ROUGH",
-    "extend": { "category": [ "SKIN_ROUGH" ] }
+    "extend": { "category": [ "ROUGH_SKIN" ] }
   },
   {
     "type": "mutation",
