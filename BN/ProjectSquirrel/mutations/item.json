@@ -468,15 +468,6 @@
     "use_action": { "type": "mutagen_iv", "mutation_category": "TERRIFYING" }
   },
   {
-    "id": "target_iv_mutagen_disresistant",
-    "copy-from": "iv_mutagen_flavor",
-    "type": "COMESTIBLE",
-    "name": "Disease resistance serum",
-    "description": "A special mutagenic serum designed to give you a single mutation. Enhances your immune system against diseases.",
-    "color": "light_gray",
-    "use_action": { "type": "mutagen_iv", "mutation_category": "DISRESISTANCE" }
-  },
-  {
     "id": "target_iv_mutagen_adrenaline",
     "copy-from": "iv_mutagen_flavor",
     "type": "COMESTIBLE",
@@ -608,7 +599,7 @@
     "name": "Rough skin serum",
     "description": "A special mutagenic serum designed to give you a single mutation. Gives your skin a rough texture.",
     "color": "light_gray",
-    "use_action": { "type": "mutagen_iv", "mutation_category": "ROUGH_SKIN" }
+    "use_action": { "type": "mutagen_iv", "mutation_category": "SKIN_ROUGH" }
   },
   {
     "id": "target_iv_mutagen_nightvision2",

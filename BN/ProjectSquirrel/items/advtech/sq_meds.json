@@ -487,7 +487,8 @@
       "effects": [ { "id": "antitoxin", "duration": "20 m" }, { "id": "cureall_lesser" } ]
     },
     "flags": [ "NUTRIENT_OVERRIDE" ],
-    "fun": 7
+    "fun": 7,
+    "vitamins": [ [ "mutant_toxin", 0 ] ]
   },
   {
     "id": "sq_royal_jelly_sap",

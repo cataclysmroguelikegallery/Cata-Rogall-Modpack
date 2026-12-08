@@ -666,10 +666,8 @@
     "copy-from": "depowered_armor",
     "looks_like": "depowered_armor",
     "name": { "str": "salvaged power armor" },
-    "extend": {
-      "flags": [ "OVERSIZE" ],
-      "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -14 } ] } ] }
-    }
+    "extend": { "flags": [ "OVERSIZE" ] },
+    "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -14 } ] } ] }
   },
   {
     "id": "depowered_helmet",
@@ -677,10 +675,8 @@
     "copy-from": "depowered_helmet",
     "looks_like": "depowered_helmet",
     "name": { "str": "salvaged power armor helmet" },
-    "extend": {
-      "flags": [ "OVERSIZE" ],
-      "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -14 } ] } ] }
-    }
+    "extend": { "flags": [ "OVERSIZE" ] },
+    "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -14 } ] } ] }
   },
   {
     "id": "power_armor_basic",
@@ -688,10 +684,8 @@
     "copy-from": "power_armor_basic",
     "looks_like": "power_armor_basic",
     "name": { "str": "power armor", "str_pl": "suits of power armor" },
-    "extend": {
-      "flags": [ "OVERSIZE" ],
-      "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -16 } ] } ] }
-    }
+    "extend": { "flags": [ "OVERSIZE" ] },
+    "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -16 } ] } ] }
   },
   {
     "id": "power_armor_basic_on",
@@ -699,10 +693,8 @@
     "copy-from": "power_armor_basic_on",
     "looks_like": "power_armor_basic",
     "name": { "str": "power armor (active)", "str_pl": "suits of power armor (active)" },
-    "extend": {
-      "flags": [ "OVERSIZE", "CLIMATE_CONTROL", "TRADER_AVOID" ],
-      "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -16 } ] } ] }
-    }
+    "extend": { "flags": [ "OVERSIZE", "CLIMATE_CONTROL", "TRADER_AVOID" ] },
+    "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -16 } ] } ] }
   },
   {
     "id": "power_armor_heavy",
@@ -710,10 +702,8 @@
     "copy-from": "power_armor_heavy",
     "looks_like": "power_armor_heavy",
     "name": { "str": "heavy power armor", "str_pl": "suits of heavy power armor" },
-    "extend": {
-      "flags": [ "OVERSIZE" ],
-      "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -20 } ] } ] }
-    }
+    "extend": { "flags": [ "OVERSIZE" ] },
+    "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -20 } ] } ] }
   },
   {
     "id": "power_armor_heavy_on",
@@ -721,10 +711,8 @@
     "copy-from": "power_armor_heavy_on",
     "looks_like": "power_armor_heavy",
     "name": { "str": "heavy power armor (active)", "str_pl": "suits of heavy power armor (active)" },
-    "extend": {
-      "flags": [ "OVERSIZE", "CLIMATE_CONTROL", "TRADER_AVOID" ],
-      "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -20 } ] } ] }
-    }
+    "extend": { "flags": [ "OVERSIZE", "CLIMATE_CONTROL", "TRADER_AVOID" ] },
+    "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -20 } ] } ] }
   },
   {
     "id": "power_armor_light",
@@ -732,10 +720,8 @@
     "copy-from": "power_armor_light",
     "looks_like": "power_armor_light",
     "name": { "str": "light power armor", "str_pl": "suits of light power armor" },
-    "extend": {
-      "flags": [ "OVERSIZE" ],
-      "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -12 } ] } ] }
-    }
+    "extend": { "flags": [ "OVERSIZE" ] },
+    "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -12 } ] } ] }
   },
   {
     "id": "power_armor_light_on",
@@ -743,10 +729,8 @@
     "copy-from": "power_armor_light_on",
     "looks_like": "power_armor_light",
     "name": { "str": "light power armor (active)", "str_pl": "suits of light power armor (active)" },
-    "extend": {
-      "flags": [ "OVERSIZE", "CLIMATE_CONTROL", "TRADER_AVOID" ],
-      "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -12 } ] } ] }
-    }
+    "extend": { "flags": [ "OVERSIZE", "CLIMATE_CONTROL", "TRADER_AVOID" ] },
+    "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -12 } ] } ] }
   },
   {
     "id": "power_armor_helmet_basic",
@@ -754,10 +738,8 @@
     "copy-from": "power_armor_helmet_basic",
     "looks_like": "power_armor_helmet_basic",
     "name": { "str": "power armor helmet" },
-    "extend": {
-      "flags": [ "OVERSIZE" ],
-      "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -16 } ] } ] }
-    }
+    "extend": { "flags": [ "OVERSIZE" ] },
+    "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -16 } ] } ] }
   },
   {
     "id": "power_armor_helmet_basic_on",
@@ -765,10 +747,8 @@
     "copy-from": "power_armor_helmet_basic_on",
     "name": { "str": "power armor helmet (active)", "str_pl": "power armor helmets (active)" },
     "looks_like": "power_armor_helmet_basic",
-    "extend": {
-      "flags": [ "OVERSIZE", "WATCH", "THERMOMETER", "CLIMATE_CONTROL", "TRADER_AVOID" ],
-      "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -16 } ] } ] }
-    }
+    "extend": { "flags": [ "OVERSIZE", "WATCH", "THERMOMETER", "CLIMATE_CONTROL", "TRADER_AVOID" ] },
+    "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -16 } ] } ] }
   },
   {
     "id": "power_armor_helmet_heavy",
@@ -776,10 +756,8 @@
     "copy-from": "power_armor_helmet_heavy",
     "looks_like": "power_armor_helmet_heavy",
     "name": { "str": "heavy power armor helmet" },
-    "extend": {
-      "flags": [ "OVERSIZE" ],
-      "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -20 } ] } ] }
-    }
+    "extend": { "flags": [ "OVERSIZE" ] },
+    "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -20 } ] } ] }
   },
   {
     "id": "power_armor_helmet_heavy_on",
@@ -787,10 +765,8 @@
     "copy-from": "power_armor_helmet_heavy_on",
     "looks_like": "power_armor_helmet_heavy",
     "name": { "str": "heavy power armor helmet (active)", "str_pl": "heavy power armor helmets (active)" },
-    "extend": {
-      "flags": [ "OVERSIZE", "WATCH", "THERMOMETER", "TRADER_AVOID" ],
-      "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -20 } ] } ] }
-    }
+    "extend": { "flags": [ "OVERSIZE", "WATCH", "THERMOMETER", "TRADER_AVOID" ] },
+    "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -20 } ] } ] }
   },
   {
     "id": "power_armor_helmet_light",
@@ -798,10 +774,8 @@
     "copy-from": "power_armor_helmet_light",
     "looks_like": "power_armor_helmet_light",
     "name": { "str": "light power armor helmet" },
-    "extend": {
-      "flags": [ "OVERSIZE" ],
-      "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -12 } ] } ] }
-    }
+    "extend": { "flags": [ "OVERSIZE" ] },
+    "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -12 } ] } ] }
   },
   {
     "id": "power_armor_helmet_light_on",
@@ -809,20 +783,16 @@
     "copy-from": "power_armor_helmet_light_on",
     "looks_like": "power_armor_helmet_light",
     "name": { "str": "light power armor helmet (active)", "str_pl": "light power armor helmets (active)" },
-    "extend": {
-      "flags": [ "OVERSIZE", "WATCH", "THERMOMETER", "TRADER_AVOID" ],
-      "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -12 } ] } ] }
-    }
+    "extend": { "flags": [ "OVERSIZE", "WATCH", "THERMOMETER", "TRADER_AVOID" ] },
+    "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -12 } ] } ] }
   },
   {
     "id": "rm13_armor",
     "type": "TOOL_ARMOR",
     "copy-from": "rm13_armor",
     "name": { "str": "RM13 combat armor" },
-    "extend": {
-      "flags": [ "OVERSIZE" ],
-      "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -12 } ] } ] }
-    },
+    "extend": { "flags": [ "OVERSIZE" ] },
+    "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -12 } ] } ] },
     "material_thickness": 3
   },
   {
@@ -830,10 +800,8 @@
     "copy-from": "rm13_armor_on",
     "type": "TOOL_ARMOR",
     "name": { "str": "RM13 combat armor (on)", "str_pl": "RM13 combat armors (on)" },
-    "extend": {
-      "flags": [ "OVERSIZE" ],
-      "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -12 } ] } ] }
-    },
+    "extend": { "flags": [ "OVERSIZE" ] },
+    "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -12 } ] } ] },
     "material_thickness": 5
   },
   {
@@ -841,20 +809,16 @@
     "copy-from": "phase_immersion_suit",
     "type": "TOOL_ARMOR",
     "name": { "str": "phase immersion suit" },
-    "extend": {
-      "flags": [ "OVERSIZE" ],
-      "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -20 } ] } ] }
-    }
+    "extend": { "flags": [ "OVERSIZE" ] },
+    "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -20 } ] } ] }
   },
   {
     "id": "phase_immersion_suit_on",
     "copy-from": "phase_immersion_suit_on",
     "type": "TOOL_ARMOR",
     "name": { "str": "phase immersion suit (on)", "str_pl": "phase immersion suits (on)" },
-    "extend": {
-      "flags": [ "OVERSIZE" ],
-      "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -20 } ] } ] }
-    }
+    "extend": { "flags": [ "OVERSIZE" ] },
+    "relic_data": { "passive_effects": [ { "has": "WORN", "condition": "ALWAYS", "values": [ { "value": "ARMOR_COLD", "add": -20 } ] } ] }
   },
   {
     "result": "armor_chitin",

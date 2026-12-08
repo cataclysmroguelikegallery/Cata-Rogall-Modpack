@@ -313,9 +313,9 @@
   },
   {
     "type": "mutation",
-    "id": "DISRESISTANCE",
-    "copy-from": "DISRESISTANCE",
-    "extend": { "category": [ "DISRESISTANCE" ] }
+    "id": "DISRESISTANT",
+    "copy-from": "DISRESISTANT",
+    "extend": { "category": [ "DISRESISTANT" ] }
   },
   {
     "type": "mutation",
@@ -403,9 +403,9 @@
   },
   {
     "type": "mutation",
-    "id": "ROUGH_SKIN",
-    "copy-from": "ROUGH_SKIN",
-    "extend": { "category": [ "ROUGH_SKIN" ] }
+    "id": "SKIN_ROUGH",
+    "copy-from": "SKIN_ROUGH",
+    "extend": { "category": [ "SKIN_ROUGH" ] }
   },
   {
     "type": "mutation",
