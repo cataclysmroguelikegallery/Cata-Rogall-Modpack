@@ -313,12 +313,6 @@
   },
   {
     "type": "mutation",
-    "id": "DISRESISTANCE",
-    "copy-from": "DISRESISTANCE",
-    "extend": { "category": [ "DISRESISTANCE" ] }
-  },
-  {
-    "type": "mutation",
     "id": "ADRENALINE",
     "copy-from": "ADRENALINE",
     "extend": { "category": [ "ADRENALINE" ] }
@@ -400,12 +394,6 @@
     "id": "ALBINO",
     "copy-from": "ALBINO",
     "extend": { "category": [ "ALBINO" ] }
-  },
-  {
-    "type": "mutation",
-    "id": "ROUGH_SKIN",
-    "copy-from": "ROUGH_SKIN",
-    "extend": { "category": [ "ROUGH_SKIN" ] }
   },
   {
     "type": "mutation",
@@ -1522,12 +1510,6 @@
     "id": "BEAK_HUM",
     "copy-from": "BEAK_HUM",
     "extend": { "category": [ "BEAK_HUM" ] }
-  },
-  {
-    "type": "mutation",
-    "id": "RADIOACTIVE",
-    "copy-from": "RADIOACTIVE",
-    "extend": { "category": [ "RADIOACTIVE" ] }
   },
   {
     "type": "mutation",
